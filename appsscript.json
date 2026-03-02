@@ -1,0 +1,22 @@
+{
+  "timeZone": "Asia/Jerusalem",
+  "dependencies": {},
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "urlFetchWhitelist": [
+    "https://*.ngrok-free.app/",
+    "https://*.ngrok-free.dev/"
+  ],
+  "gmail": {
+    "name": "SentinelShield Scorer",
+    "logoUrl": "https://www.gstatic.com/images/icons/material/system/1x/security_black_24dp.png",
+    "contextualTriggers": [
+      {
+        "unconditional": {},
+        "onTriggerFunction": "getContextualAddOn"
+      }
+    ],
+    "primaryColor": "#4285f4",
+    "secondaryColor": "#4285f4"
+  }
+}

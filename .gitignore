@@ -1,0 +1,12 @@
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+*.db
+
+# OS specific
+.DS_Store
